@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "dungeons-for-eternity",
+    "title": "dungeons for eternity",
+    "tagline": "A medieval type dungeon crawler game",
+    "versions": [
+      {
+        "label": "Latest release",
+        "version": "1.0.0",
+        "entry": "./games/dungeons-for-eternity/index.html",
+        "notes": "Initial launcher release.",
+        "assets": [
+          "./games/dungeons-for-eternity/index.html"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dungeons-of-eternity-2",
+    "title": "dungeons of eternity 2",
+    "tagline": "The sequel dungeon adventure",
+    "versions": [
+      {
+        "label": "Latest release",
+        "version": "1.0.0",
+        "entry": "./games/dungeons-of-eternity-2/index.html",
+        "notes": "Initial launcher release.",
+        "assets": [
+          "./games/dungeons-of-eternity-2/index.html"
+        ]
+      }
+    ]
+  }
+]

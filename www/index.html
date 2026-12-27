@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dungeons Launcher</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="profile">haraldingdang</div>
+    <nav id="game-list"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="game-title">Loading...</h1>
+      <div class="tabs">
+        <button class="tab active" data-tab="play">Play</button>
+        <button class="tab" data-tab="installations">Installations</button>
+        <button class="tab" data-tab="notes">Patch Notes</button>
+      </div>
+    </header>
+
+    <section id="tab-play" class="panel hero">
+      <p id="game-tagline"></p>
+    </section>
+
+    <section id="tab-installations" class="panel hidden"></section>
+    <section id="tab-notes" class="panel hidden"></section>
+
+    <footer class="launch-bar">
+      <select id="version-select"></select>
+      <button id="action-btn" class="play-btn">INSTALL</button>
+      <span id="status-text">Ready</span>
+    </footer>
+  </main>
+
+  <div id="stage" class="stage hidden">
+    <div class="stage-bar">
+      <button id="back-btn">Back to Launcher</button>
+      <button id="restart-btn">Restart</button>
+      <button id="fullscreen-btn">Fullscreen</button>
+    </div>
+    <iframe id="game-frame" title="Game Stage"></iframe>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
